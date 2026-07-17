@@ -1,30 +1,45 @@
 # 🍽️ Zomato Analytics Dashboard | Power BI
 
-## 📌 Project Overview
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0176D3?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-The **Zomato Analytics Dashboard** is an end-to-end Power BI project designed to analyze restaurant data from multiple countries. This project transforms raw restaurant data into meaningful business insights through interactive dashboards, DAX calculations, Power Query transformations, and data modeling.
-
-The dashboard helps stakeholders understand restaurant distribution, customer ratings, pricing trends, cuisines, online delivery services, and restaurant growth over time.
+<p align="center">
+  <img src="Dashboard/Dashboard.png" alt="Zomato Analytics Dashboard" width="100%">
+</p>
 
 ---
 
-## 🎯 Objectives
+# 📌 Project Overview
+
+The **Zomato Analytics Dashboard** is an end-to-end Business Intelligence project built using **Power BI** to analyze restaurant data from multiple countries. The project transforms raw data into interactive dashboards that provide meaningful business insights into restaurant distribution, customer ratings, pricing trends, cuisines, online delivery services, and restaurant growth over time.
+
+This dashboard enables stakeholders to make informed business decisions through interactive visualizations, KPIs, DAX calculations, and data modeling.
+
+---
+
+# 🎯 Objectives
 
 - Analyze restaurant distribution across countries and cities
-- Track restaurant opening trends over time
-- Compare ratings across restaurants
-- Analyze pricing categories
-- Study online delivery and table booking availability
+- Track restaurant openings over different years
+- Compare restaurant ratings
+- Analyze restaurant pricing categories
+- Evaluate online delivery and table booking services
 - Identify popular cuisines
-- Build an interactive dashboard for business decision-making
+- Develop an interactive dashboard for business analysis
 
 ---
 
-## 📊 Dashboard Preview
+# 🚀 Project Highlights
 
-> *(Upload your dashboard screenshot here)*
-
-![Dashboard](Dashboard/Dashboard.png)
+- Built a fully interactive Power BI dashboard
+- Created a dynamic Calendar Table using DAX
+- Designed an optimized data model
+- Converted local currencies into USD
+- Performed data cleaning using Power Query
+- Developed multiple business KPIs
+- Created interactive slicers for dynamic analysis
 
 ---
 
@@ -32,172 +47,170 @@ The dashboard helps stakeholders understand restaurant distribution, customer ra
 
 The dataset contains restaurant information including:
 
-- Restaurant Name
 - Restaurant ID
+- Restaurant Name
 - Country
 - City
 - Cuisines
 - Currency
 - Average Cost for Two
 - Rating
-- Table Booking
-- Online Delivery
-- Opening Date
 - Price Range
+- Online Delivery
+- Table Booking
+- Opening Date
 
 ---
 
-# 🛠 Tools & Technologies
+# 🛠️ Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
 - DAX
 - Data Modeling
-- Excel
+- Microsoft Excel
 
 ---
 
-# 📋 Project Tasks
+# 🔄 Data Preparation
 
-### ✔ Data Modeling
+### Data Cleaning
 
-- Imported Excel data
+- Removed unnecessary columns
+- Handled missing values
+- Corrected data types
+- Standardized formats
+- Converted local currencies into USD
+
+---
+
+### Data Modeling
+
 - Created relationships between tables
-- Built a star schema model
+- Built a Star Schema
+- Optimized the model for performance
 
 ---
 
-### ✔ Calendar Table
+### Calendar Table
 
-Created a dynamic Calendar Table using the minimum and maximum dates.
-
-Generated:
+Created a Dynamic Calendar Table including:
 
 - Year
 - Month Number
 - Month Name
 - Quarter
 - Year-Month
-- Weekday Number
-- Weekday Name
+- Weekday
 - Financial Month
 - Financial Quarter
 
 ---
 
-### ✔ Data Transformation
-
-- Converted Average Cost for Two into USD
-- Cleaned null values
-- Removed duplicates
-- Standardized data formats
-
----
-
-# 📈 KPIs
-
-### Restaurant Analysis
-
-- Total Restaurants
-- Restaurants by Country
-- Restaurants by City
-- Restaurant Opening Trend
-
----
-
-### Customer Insights
-
-- Average Rating
-- Rating Distribution
-- Top Rated Countries
-
----
-
-### Pricing Analysis
-
-- Average Cost
-- Price Buckets
-
-  - Budget
-  - Moderate
-  - Expensive
-  - Luxury
-
----
-
-### Service Analysis
-
-- Percentage of Restaurants with Table Booking
-- Percentage of Restaurants with Online Delivery
-
----
-
-### Cuisine Analysis
-
-- Restaurant Count by Cuisine
-- Popular Cuisine Distribution
-
----
-
 # 📊 Dashboard Features
 
-✅ KPI Cards
+✔ KPI Cards
 
 - Total Countries
 - Total Cities
 - Total Restaurants
 - Average Rating
 
----
+✔ Interactive Filters
 
-✅ Interactive Filters
-
-- Year
-- City
 - Country
+- City
+- Year
 - Cuisine
 - Currency
 
----
-
-✅ Visualizations
+✔ Visualizations
 
 - Restaurant Count by City
-- Restaurant Count by Rating
-- Restaurant Openings Trend
+- Restaurant Count by Country
+- Restaurant Opening Trend
+- Rating Distribution
 - Average Rating by Country
 - Price Bucket Distribution
-- Global Restaurant Map
-- KPI Cards
+- Interactive KPI Cards
 - Gauge Chart
-- Donut Chart
+- Bar Charts
 - Line Chart
-- Bar Chart
+- Donut Chart
 
 ---
 
-# 📌 Key Business Insights
+# 📈 Key Performance Indicators (KPIs)
 
-- India has the largest number of restaurants.
-- Most restaurants fall under the **Budget** price category.
-- Average restaurant rating is approximately **2.89**.
+### Restaurant Analysis
+
+- Number of Restaurants by Country
+- Number of Restaurants by City
+- Restaurant Openings Trend
+
+### Customer Insights
+
+- Average Rating
+- Rating Distribution
+- Highest Rated Countries
+
+### Pricing Analysis
+
+Price Buckets
+
+- Budget
+- Moderate
+- Expensive
+- Luxury
+
+### Service Analysis
+
+- Percentage of Restaurants with Online Delivery
+- Percentage of Restaurants with Table Booking
+
+### Cuisine Analysis
+
+- Most Popular Cuisines
+- Cuisine Distribution
+
+---
+
+# 💡 Key Business Insights
+
+- India has the highest number of restaurants in the dataset.
+- New Delhi, Gurgaon, and Noida have the highest restaurant concentration.
+- Most restaurants belong to the **Budget** pricing category.
+- The average restaurant rating is approximately **2.89**.
 - Restaurant openings increased significantly after 2016.
-- Only a small percentage of restaurants belong to the Luxury category.
-- Cities like **New Delhi**, **Gurgaon**, and **Noida** have the highest restaurant concentration.
-- Countries such as **Philippines** and **Turkey** have comparatively higher average ratings.
+- Countries such as the Philippines and Turkey have comparatively higher average ratings.
+- Only a small percentage of restaurants fall under the Luxury category.
 
 ---
 
-# 📚 Skills Demonstrated
+# 📊 Business Impact
+
+This dashboard helps business owners and decision-makers to:
+
+- Identify high-performing cities
+- Analyze restaurant growth trends
+- Compare customer ratings
+- Understand pricing strategies
+- Evaluate online delivery adoption
+- Improve customer service decisions
+
+---
+
+# 🧠 Skills Demonstrated
 
 - Data Cleaning
+- Data Transformation
 - Data Modeling
 - DAX
 - Power Query
 - Business Intelligence
 - Dashboard Design
-- KPI Development
 - Data Visualization
+- KPI Development
 - Analytical Thinking
 
 ---
@@ -205,45 +218,46 @@ Generated:
 # 📁 Repository Structure
 
 ```
-📦 Zomato-Analytics-Dashboard
-│
-├── Dataset/
-│   ├── Zomato Dataset.xlsx
-│
-├── Dashboard/
-│   ├── Zomato Analytics.pbix
-│
-├── Images/
-│   ├── Dashboard.png
+Zomato-Analytics-Dashboard
 │
 ├── README.md
+│
+├── Dataset
+│   └── Zomato Dataset.xlsx
+│
+├── Dashboard
+│   ├── Zomato Analytics.pbix
+│   └── Dashboard.png
+│
+└── Documentation
+    └── Project Requirements.pdf
 ```
 
 ---
 
 # 🚀 Future Improvements
 
-- Customer segmentation analysis
-- Restaurant recommendation model
-- Sentiment analysis using customer reviews
-- Forecasting restaurant growth
-- AI-powered insights using Power BI Copilot
-- Mobile responsive dashboard
+- Customer Segmentation Analysis
+- Restaurant Recommendation System
+- Forecasting Restaurant Growth
+- AI-powered Insights
+- Sentiment Analysis using Customer Reviews
+- Mobile Optimized Dashboard
 
 ---
 
 # 👨‍💻 Author
 
-**Jarupula Nithin**
+## **Jarupula Nithin**
 
-📧 Email: your-email@example.com
+💼 **Aspiring Data Analyst**
 
-🔗 LinkedIn:
-https://linkedin.com/in/jarupula-nithin-1571bb2a5
+### 📬 Connect with me
 
-💻 GitHub:
-https://github.com/nithin5020
+- 📧 **Email:** nithin.naikj4267@gmail.com
+- 💼 **LinkedIn:** https://linkedin.com/in/jarupula-nithin-1571bb2a5
+- 💻 **GitHub:** https://github.com/nithin5020
 
 ---
 
-## ⭐ If you found this project useful, don't forget to Star this repository!
+# ⭐ If you found this project useful, consider giving it a Star!
