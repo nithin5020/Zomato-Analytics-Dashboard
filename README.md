@@ -6,9 +6,8 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 <p align="center">
-  <img src="Dashboard/Dashboard.png" alt="Zomato Analytics Dashboard" width="100%">
+  <img src="Dashboard.png" alt="Zomato Analytics Dashboard" width="100%">
 </p>
-
 ---
 
 # 📌 Project Overview
